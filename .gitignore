@@ -1,0 +1,29 @@
+# Build output
+x64/
+bin/
+out/
+build/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.vcxproj.filters
+
+# Compiled files
+*.obj
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+*.bat
+
+# Other
+*.log
+Thumbs.db
+desktop.ini
