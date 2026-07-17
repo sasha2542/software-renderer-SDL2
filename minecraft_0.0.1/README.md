@@ -34,7 +34,7 @@ minecraft_0.0.1/
 ├── camera.h/cpp          # Камера с WASD + управление мышью
 ├── obj_model.h/cpp       # Загрузчик OBJ-моделей
 ├── texture.h/cpp         # Загрузчик BMP-текстур
-├── light.h/cpp           | Расчёты освещения
+├── light.h/cpp           # Расчёты освещения
 ├── render_triangle.h/cpp # Растеризация треугольников
 ├── struct_triangle.h     # Структуры данных треугольников
 ├── scene.h/cpp           # Управление сценой
